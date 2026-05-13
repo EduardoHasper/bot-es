@@ -1,0 +1,23 @@
+body {
+    background-color: #1a1a1a;
+    color: white;
+    font-family: sans-serif;
+}
+
+/* Esconde todos os passos */
+.passo {
+    display: none;
+}
+
+/* Mostra apenas o que tiver a classe ativo */
+.passo.ativo {
+    display: block;
+}
+
+.btn-proximo {
+    background-color: #ffcc00;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-right: 10px;
+}
