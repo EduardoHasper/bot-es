@@ -2,24 +2,162 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="style.css">
-    <title>Em busca da cidade perdida</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventura na Cidade Perdida</title>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #e2e8f0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background-color: #1e293b;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #38bdf8;
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .passo {
+            display: none;
+        }
+        .passo.ativo {
+            display: block;
+        }
+        .ascii-art {
+            font-family: monospace;
+            white-space: pre;
+            background-color: #020617;
+            color: #4ade80;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 11px;
+            line-height: 1.2;
+            margin: 20px 0;
+            border: 1px solid #22c55e;
+        }
+        .botoes {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        button {
+            background-color: #38bdf8;
+            color: #0f172a;
+            border: none;
+            padding: 12px 24px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background-color: #0ea5e9;
+        }
+        .final-badge {
+            display: inline-block;
+            background-color: #eab308;
+            color: #0f172a;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+    </style>
 </head>
 <body>
-    <main>
-        <div class="passo ativo" id="passo-0">
-            <p>Um dia desses, dentro de um livro da biblioteca, descobri uma carta antiga sobre uma cidade perdida...</p>
-            <button class="btn-proximo" data-proximo="1">Rio de Janeiro</button>
-            <button class="btn-proximo" data-proximo="2">Pernambuco</button>
+
+<div class="container">
+    <h1>Aventura: A Cidade Perdida</h1>
+
+    <div class="passo ativo" id="passo-11">
+        <p>Dentro da cidade perdida no Amazonas, você descobre segredos antigos e ruínas colossais que mudam tudo o que conhecemos sobre a história. O que você faz agora?</p>
+        
+        <div class="ascii-art">
+     /\                       /\          /\
+    /  \       _..---.._     /  \        /  \   .-.
+   /    \    .'         '.  /    \      /    \  | |
+  /      \  /             \/      \    /      \ | |
+ /________\/               \_______\  /________\| |
+   | |  | |   /|_______|\    | |  | |   | |  | |
+   | |  | |  /   __ __   \   | |  | |   | |  | |
+   |_|  |_| |   |  |  |   |  |_|  |_|   |_|  |_|
+  =======[_]|   |  |  |   |_[_]==================
+  | .--. |  |   |  |  |   |  | .--. |  | .--. |
+  | |  | |  |   |  |  |   |  | |  | |  | |  | |
+  | |--| |  |___|__|__|___|  | |--| |  | |--| |
+  | |__| |  /             \  | |__| |  | |__| |
+ /        \/_  _  _  _  _  \_/        \/        \
+/____________\/_\/_\/_\/_\/______________________\
+         ||  ||  ||  ||  ||         ||
+   _..---||--||--||--||--||---.._   ||
+.-'      ||  ||  ||  ||  ||      '-.||
+|  [__]  ||  ||  ||  ||  ||  [__]  ||
+|________||__||__||__||__||________||
+        /                    \
+       /                      \
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   ~~   ~~   ~   ~~   ~~   ~   ~~   ~~   ~
         </div>
 
-        <div class="passo" id="passo-1">
-            <p>Você começa sua jornada no Rio de Janeiro, subindo o Pico da Tijuca...</p>
-            <button class="btn-proximo" data-proximo="3">Procurar a pista no topo</button>
-            <button class="btn-proximo" data-proximo="4">Desistir</button>
+        <div class="botoes">
+            <button onclick="irParaPasso(12)">Estudar as ruínas e compartilhar o conhecimento</button>
+            <button onclick="irParaPasso(13)">Manter a cidade em segredo e torná-la sua base</button>
         </div>
-    </main>
+    </div>
 
-    <script src="script.js"></script>
+    <div class="passo" id="passo-12">
+        <p>Você publica suas descobertas arqueológicas para o mundo todo. Cientistas de todos os continentes vêm para estudar o local. Você se torna um arqueólogo mundialmente famoso e dedica sua vida a liderar a preservação deste patrimônio da humanidade.</p>
+        <p>O final da sua aventura é o: <span class="final-badge">★ Sucesso Profissional ★</span></p>
+        <div class="botoes">
+            <button onclick="reiniciar()">Jogar Novamente</button>
+        </div>
+    </div>
+
+    <div class="passo" id="passo-13">
+        <p>Você decide apagar as pistas que deixaram para trás. A cidade permanece segura, isolada do resto do mundo moderno. Ela se torna o seu refúgio secreto, um santuário para você e poucos escolhidos viverem em total harmonia com a natureza antiga.</p>
+        <p>O final da sua aventura é o: <span class="final-badge">👁 Segredo Eterno 👁</span></p>
+        <div class="botoes">
+            <button onclick="reiniciar()">Jogar Novamente</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    function irParaPasso(proximoPasso) {
+        // Esconde todos os passos ativos
+        const passos = document.querySelectorAll('.passo');
+        passos.forEach(passo => passo.classList.remove('ativo'));
+        
+        // Mostra o passo de destino selecionado
+        const passoDestino = document.getElementById('passo-' + proximoPasso);
+        if (passoDestino) {
+            passoDestino.classList.add('ativo');
+        }
+    }
+
+    function reiniciar() {
+        irParaPasso(11);
+    }
+</script>
+
 </body>
 </html>
