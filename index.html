@@ -16,7 +16,7 @@
             align-items: center;
         }
         .container {
-            max-width: 850px;
+            max-width: 900px;
             width: 100%;
             background-color: #1c2541;
             padding: 30px;
@@ -48,20 +48,20 @@
         .ascii-art {
             font-family: monospace;
             white-space: pre;
-            background-color: #010813;
-            color: #3a0ca3;
-            padding: 15px;
+            background-color: #020813;
+            padding: 18px;
             border-radius: 8px;
             overflow-x: auto;
-            font-size: 10px;
-            line-height: 1.2;
-            margin: 20px 0;
-            border: 1px solid #4cc9f0;
+            font-size: 11px;
+            line-height: 1.15;
+            margin: 25px 0;
+            border: 1px solid #3a506b;
+            text-shadow: 0 0 2px rgba(0,0,0,0.8);
         }
-        /* Cores temáticas para as artes */
-        .art-rio { color: #4cc9f0; }
-        .art-pico { color: #f72585; }
-        .art-rio-amazonas { color: #4361ee; }
+        /* Cores exclusivas para destacar cada elemento visual */
+        .art-rio { color: #38bdf8; }
+        .art-pico { color: #f43f5e; }
+        .art-rio-amazonas { color: #60a5fa; }
         .art-cidade { color: #4ade80; }
         
         .botoes {
@@ -74,7 +74,7 @@
             background-color: #4cc9f0;
             color: #0b132b;
             border: none;
-            padding: 12px 20px;
+            padding: 14px 22px;
             font-size: 14px;
             font-weight: bold;
             font-family: 'Courier New', Courier, monospace;
@@ -82,7 +82,7 @@
             cursor: pointer;
             transition: all 0.2s ease;
             flex: 1;
-            min-width: 200px;
+            min-width: 220px;
         }
         button:hover {
             background-color: #f72585;
@@ -96,12 +96,6 @@
             padding: 6px 12px;
             border-radius: 4px;
             font-weight: bold;
-            animation: pulse 1.5s infinite;
-        }
-        @keyframes pulse {
-            0% { opacity: 0.8; }
-            50% { opacity: 1; }
-            100% { opacity: 0.8; }
         }
     </style>
 </head>
@@ -114,21 +108,24 @@
         <p>Sua jornada começa no movimentado solo do Rio de Janeiro. Antigos mapas indicam que o primeiro segredo para encontrar a relíquia perdida está escondido na cidade maravilhosa. O que você decide fazer?</p>
         
         <div class="ascii-art art-rio">
-              _    _ 
-             | |  | |
-        _ __ | |__| |
-       | '_ \|  __  |
-       | |_) | |  | |
-       | .__/|_|  |_|
-       | |           
-       |_|           
-   _ _ _ _ _/\_ _ _ _ _
-  \                   /
-   \   ____________  /
-    \  \          / /
-     \  \        / /
-      \  \______/ /
-       \_________/
+                            _.._
+                           /_/\_\
+                          | _||_ |
+             _____________||____||_____________
+            / _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\
+           [________  _______________________ _]
+                    ||  _ _ _ _  ||
+                    || |   |   | ||
+                    || |___|___| ||
+                    || |   |   | ||
+                   /  \|___|___|/  \
+                  /                 \
+                 /                   \
+             _.-'                     '-._
+           _/                             \_
+          /                                 \
+  _______/___________________________________\_______
+  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
         </div>
 
         <div class="botoes">
@@ -141,18 +138,20 @@
         <p>Você escala até o topo do pico. Ventos fortes rugem ao seu redor, mas sob uma pedra solta na miragem do horizonte, você encontra um pergaminho com coordenadas que apontam diretamente para o Norte do país.</p>
         
         <div class="ascii-art art-pico">
-                 /\
-                /  \
-               /    \
-              /      \
-             /  /\    \
-            /  /  \    \
-           /  /    \    \
-          /  /      \    \
-       _ / _/________\___ \_
-      /                     \
-     /   _.._         _.._   \
-    /___/    \_______/    \___\
+                     /\
+                    /  \
+                   / /\ \
+                  / /  \ \
+                 / /    \ \
+                / /_/|   \ \
+               /  ___|    \ \
+              / /          \ \
+             / /            \ \
+            / /_..--------.._\ \
+           /____________________\
+          /                      \
+         /   ###          ###     \
+        /____###__________###______\
         </div>
 
         <div class="botoes">
@@ -172,17 +171,21 @@
         <p>Você desembarca no coração da Floresta Amazônica. Diante de você, as águas se dividem violentamente em uma bifurcação perigosa cercada por árvores densas. Qual caminho o seu instinto manda seguir?</p>
         
         <div class="ascii-art art-rio-amazonas">
-     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-        \       /        /
-         \     /        /
-          \   /        /
-           \ /        /
-            |        /
-            |       /
-            |      /
-           /      /
-          /      /
-     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      _((_))_                           _((_))_
+     (#######)                         (#######)
+    _(_//_\\_)_                       _(_//_\\_)_
+   |===========|                     |===========|
+   |           |    /~~~~~~~~~\      |           |
+   |           |   /           \     |           |
+   |           |  /             \    |           |
+   |           | /   /~~~~~~~\   \   |           |
+   |           |/   /         \   \  |           |
+   |               /           \   \ |           |
+   |              /             \   \|           |
+   |             /               \               |
+   |            /                 \              |
+   |___________/___________________\_____________|
+   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
         </div>
 
         <div class="botoes">
@@ -207,33 +210,27 @@
     </div>
 
     <div class="passo" id="passo-7">
-        <p>Incrível! Suas escolhas guiaram você até o centro da Cidade Perdida. Paredões geométricos e uma pirâmide esquecida guardam os maiores tesouros e conhecimentos da antiguidade. O que você fará com essa descoberta histórica?</p>
+        <p>Incrível! Suas escolhas guiaram você até o centro da Cidade Perdida. Paredões geométricos e uma grande pirâmide esquecida guardam os maiores tesouros da antiguidade. O que você fará com essa descoberta?</p>
         
         <div class="ascii-art art-cidade">
-     /\                       /\          /\
-    /  \       _..---.._     /  \        /  \   .-.
-   /    \    .'         '.  /    \      /    \  | |
-  /      \  /             \/      \    /      \ | |
- /________\/               \_______\  /________\| |
-   | |  | |   /|_______|\    | |  | |   | |  | |
-   | |  | |  /   __ __   \   | |  | |   | |  | |
-   |_|  |_| |   |  |  |   |  |_|  |_|   |_|  |_|
-  =======[_]|   |  |  |   |_[_]==================
-  | .--. |  |   |  |  |   |  | .--. |  | .--. |
-  | |  | |  |   |  |  |   |  | |  | |  | |  | |
-  | |--| |  |___|__|__|___|  | |--| |  | |--| |
-  | |__| |  /             \  | |__| |  | |__| |
- /        \/_  _  _  _  _  \_/        \/        \
-/____________\/_\/_\/_\/_\/______________________\
-         ||  ||  ||  ||  ||         ||
-   _..---||--||--||--||--||---.._   ||
-.-'      ||  ||  ||  ||  ||      '-.||
-|  [__]  ||  ||  ||  ||  ||  [__]  ||
-|________||__||__||__||__||________||
-        /                    \
-       /                      \
-  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-   ~~   ~~   ~   ~~   ~~   ~   ~~   ~~   ~
+                         ______
+                        /______\
+                       ||  ||  ||
+                     __||__||__||__
+                    /______________\
+                   ||   ________   ||
+                 __||__|        |__||__
+                /______________________\
+               ||   ________________   ||
+             __||__|                |__||__
+            /______________________________\
+           ||   ____   __________   ____   ||
+         __||__|    | |  ______  | |    |__||__
+        /___________|_|____________|_|_________\
+       ||                                       ||
+      _||_______________________________________||_
+     /_____________________________________________\
+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
         </div>
 
         <div class="botoes">
@@ -243,7 +240,7 @@
     </div>
 
     <div class="passo" id="passo-8">
-        <p>Você documenta tudo rigorosamente. Suas pesquisas revolucionam os livros de história e você ganha reconhecimento mundial como o maior explorador do século, garantindo a proteção governamental do local.</p>
+        <p>Você documenta tudo rigorosamente. Suas pesquisas revolucionam os livros de história e você ganha reconhecimento mundial como o maior explorador do século, garantindo a proteção do local.</p>
         <p>Seu destino final foi: <span class="final-badge">👑 Glória Arqueológica</span></p>
         <div class="botoes">
             <button onclick="reiniciar()">Jogar Novamente</button>
@@ -251,7 +248,7 @@
     </div>
 
     <div class="passo" id="passo-9">
-        <p>Você decide destruir o mapa e as pistas. A cidade continua intocada, livre da exploração comercial. Você se muda permanentemente para lá, tornando-se o guardião secreto de segredos imensuráveis.</p>
+        <p>Você decide destruir o mapa e as pistas. A cidade continua intocada, livre da exploração comercial. Você se muda permanentemente para lá, tornando-se o guardião de segredos imensuráveis.</p>
         <p>Seu destino final foi: <span class="final-badge">🍃 O Guardião Eterno</span></p>
         <div class="botoes">
             <button onclick="reiniciar()">Jogar Novamente</button>
@@ -262,17 +259,14 @@
 
 <script>
     function irParaPasso(proximoPasso) {
-        // Esconde todos os passos da tela
         const passos = document.querySelectorAll('.passo');
         passos.forEach(passo => passo.classList.remove('ativo'));
         
-        // Ativa apenas o passo desejado
         const passoDestino = document.getElementById('passo-' + proximoPasso);
         if (passoDestino) {
             passoDestino.classList.add('ativo');
         }
         
-        // Rola a tela automaticamente para o topo do container
         window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
